@@ -1,111 +1,102 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Charalampos Panagopoulos — Full-Stack Development, AI, Homelab" width="100%" />
+  <img src="assets/banner.png" alt="Charalampos Panagopoulos: Full-Stack Development, AI Integration, Homelab" width="100%" />
 </p>
-<br/>
 
-# 👋 Hi, I'm Charalampos Panagopoulos
+<p align="center">
+  <a href="https://cpanagopoulos.dev"><img src="https://img.shields.io/badge/Portfolio-cpanagopoulos.dev-0F172A?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/c-panagopoulos"><img src="https://img.shields.io/badge/LinkedIn-c--panagopoulos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:contact@cpanagopoulos.dev"><img src="https://img.shields.io/badge/Email-contact%40cpanagopoulos.dev-334155?style=for-the-badge" alt="Email" /></a>
+</p>
 
-Junior full-stack developer based in Athens, Greece, changing careers from customer and technical support. I build and deploy real software across React, Node.js and PostgreSQL, integrate AI into practical tools, and run my own self-hosted homelab for development and automation.
+## Hi, I'm Charalampos (Haris) 👋
 
-My approach is simple: I build things that solve real problems — from a production AI chatbot to automations that remove hours of manual work from my week.
+I'm a junior full-stack developer in Athens, Greece. I build **AI agents and full-stack apps that keep working in production**, with React, Node.js and PostgreSQL, and I run them on servers I manage myself.
 
----
+I came to software from customer and technical support, where four years taught me to find the real cause behind a vague problem and to follow every case until it is closed. I bring the same habit to code: **the model proposes, the code decides, and I measure before I change anything.**
 
-## Featured Projects
-
-### [Hermes — AI Customer-Service Chatbot](https://github.com/c-panagopoulos/hermes-ai) &nbsp;·&nbsp; [Live Demo](https://hermes.cpanagopoulos.dev)
-
-A live, full-stack AI chatbot with a custom Retrieval-Augmented Generation (RAG) pipeline.
-
-- **Custom RAG pipeline** — documents are chunked, embedded, and stored in PostgreSQL with `pgvector`, then retrieved by cosine similarity to ground every response
-- **Real-time token streaming** over Server-Sent Events, rendered word-by-word on a React frontend
-- **JWT-protected admin dashboard** with live analytics (containment/escalation rates, handle time) and drag-and-drop document ingestion
-- **Automatic human-handoff escalation** via an n8n webhook with full conversation history
-- **Deployed live**, frontend on Vercel and backend on Railway, with rate limiting and an OpenAI-compatible LLM layer (Groq in production, local Ollama in development)
-
-`React 19` · `Vite` · `Tailwind` · `Node.js / Express` · `PostgreSQL + pgvector` · `Groq / Ollama` · `n8n` · `Vercel`
-
-### [tapstudy — NFC-Triggered Study Tracker](https://github.com/c-panagopoulos/tapstudy) &nbsp;·&nbsp; [Live Demo](https://tapstudy.cpanagopoulos.dev)
-
-A self-hosted study tracker triggered by tapping an NFC tag on a desk — no app to open, no timer to remember to start.
-
-- **Fact-first AI insights** — a local LLM (Ollama) never computes a number itself; every percentage, delta, and projection is precomputed in code and handed to the model purely to phrase into a sentence, avoiding the arithmetic errors small models make when asked to reason over raw stats
-- **NFC-triggered UX** — tapping a programmed tag hits a single `/scan` endpoint that starts or stops a session, with an animated confirmation screen and zero app-switching
-- **Single-container self-hosted deployment** — Postgres, Express, and nginx run together in one Docker image behind a bash entrypoint, deployed to both a homelab server and a public read-only demo on a Hetzner VPS behind a Cloudflare Tunnel
-- **Hardened for public exposure** — per-IP rate limiting, a read-only mode that blocks every mutating route at the backend (not just hidden in the UI), and a global error handler that never leaks stack traces
-- **Accessible guided onboarding tour** — dynamically positioned coach marks with full keyboard/screen-reader support (ARIA dialog semantics, managed focus, Escape-to-close)
-
-`React 19` · `Vite` · `Tailwind CSS` · `Recharts` · `Express` · `PostgreSQL` · `Ollama` · `Docker` · `Cloudflare Tunnel`
-
-### [Ghost Data — Deletion-Audit Agent](https://github.com/c-panagopoulos/deletion-audit-agent) &nbsp;·&nbsp; [Decision Records](https://github.com/c-panagopoulos/deletion-audit-agent/blob/main/code/docs/decisions.md)
-
-Built solo with Claude Code in about 8-9 hours of work during the 24-hour HackerRank Orchestrate hackathon (Oct 2026): an agent that audits whether a customer's personal data is really deleted, across replicas, search indexes, backups, and the sync jobs that quietly bring it back.
-
-- **The model proposes, the code decides** — LLMs only handle what's genuinely unstructured (whether a request in any language asks for deletion, facts that exist only inside a PDF or screenshot); identity, time rules, policy, and ordering are deterministic code, and every model answer is validated before it can affect the result
-- **Reads messy, multi-format evidence** — SQL snapshots and replicas, JSON exports, six log formats joined by trace id, handover notes, PDFs, and screenshots, all reduced to one record shape
-- **Every finding cites its evidence** — separating what the auditor could have *known* at audit time from what can actually be *cited* took status accuracy on the sample cases from 75% to 96.9%
-- **Scored 25.2 / 30** on output graded against hidden answers for 518 requests, for about $0.17 in API cost from an empty cache
-- **Zero npm dependencies, byte-identical rebuilds** — cached model answers, a file-level output verifier, and prompt-injection guards for request text, logs, and PDFs
-
-`Node.js 22` · `node:sqlite` · `Groq (gpt-oss-120b)` · `Gemini Vision` · `Zero dependencies`
-
-### [AI-Powered Learning Notes Automation](https://github.com/c-panagopoulos/n8n-automations)
-
-An n8n workflow that turns handwritten notes into formatted, searchable Nextcloud Deck cards using OpenAI Vision.
-
-- Saves ~9 minutes per note (estimated)
-- Custom Markdown template, runs self-hosted in Docker
-- Demonstrates real-world workflow engineering
-
-### [Personal Portfolio Website](https://github.com/c-panagopoulos/Personal-Website) &nbsp;·&nbsp; [Live Site](https://cpanagopoulos.dev)
-
-A full-stack portfolio site where the "about me" section is a real RAG-powered chat assistant, not static text — every answer is grounded in a set of indexed documents and cites the source chunks it actually used.
-
-- **Retrieval-augmented, not hallucinated** — documents are embedded locally via Ollama and retrieved from PostgreSQL + `pgvector` by cosine similarity; if the docs don't cover something, it says so instead of guessing
-- **Multi-turn conversation memory** — follow-up questions resolve correctly against the last few exchanges instead of being answered blind
-- **Hardened against prompt injection** — a locked-down system prompt plus a deterministic backstop that catches a system-prompt leak mid-stream and swaps it for a generic error
-- **Dual-provider LLM fallback** — Groq primary, Gemini automatic fallback if the daily quota is exhausted
-- **Self-hosted deployment** — Docker Compose on a Hetzner VPS, exposed through a Cloudflare Tunnel with zero public ports opened
-
-`React` · `Vite` · `Express` · `PostgreSQL + pgvector` · `Ollama` · `Groq / Gemini` · `Docker`
+<table>
+  <tr>
+    <td align="center" width="33%">🥉<br/><b>Bronze medal</b><br/>HackerRank Orchestrate, Dec 2026<br/><sub>#534 of 4,459 · top 13%</sub></td>
+    <td align="center" width="33%">🚀<br/><b>3 live demos</b><br/>Hermes · TapStudy · Portfolio<br/><sub>each one built and deployed end to end</sub></td>
+    <td align="center" width="33%">🖥️<br/><b>Self-hosted homelab</b><br/>Debian · Docker · monitoring<br/><sub>where my tools and automations run</sub></td>
+  </tr>
+</table>
 
 ---
 
-## Tech Stack
+## ✨ Featured projects
 
-**Frontend:** React · JavaScript (ES6+) · Vite · Tailwind CSS · shadcn/ui · HTML5 · CSS3 · Bootstrap
+### 🥉 [Campaign Budget Agent](https://github.com/c-panagopoulos/campaign-budget-agent) &nbsp;·&nbsp; [Decision records](https://github.com/c-panagopoulos/campaign-budget-agent/blob/main/docs/decisions.md)
 
-**Backend:** Node.js · Express · REST APIs · Server-Sent Events · JWT Auth · PostgreSQL · pgvector
+**Bronze medal at HackerRank Orchestrate (December 2026), ranked #534 of 4,459.** Built with Claude Code in under 7 hours of the 24-hour hackathon: an AI agent that decides which ads a marketing agency should fund, where, and how much, for 500 client requests, using only the evidence available on each decision date.
 
-**AI & Automation:** RAG · OpenAI Embeddings · LLM Integration (Groq, Gemini, Ollama) · LLM Evaluation · Prompt Engineering · n8n
+- **Code calculates, the LLM judges, the verifier enforces.** Every metric comes from deterministic code; Claude Haiku only judges, through 13 read-only tools on a hand-built Messages API loop; a verifier blocks any invalid plan and, when in doubt, spends nothing
+- **Scored by HackerRank:** code 27/30, output 24.3/30
+- **My own evaluation:** exact allocations on 36 of 37 labelled samples, 0 hard-rule failures across the 500 requests, and the attacker's target funded in 0 of 42 prompt-injection runs
+- **About half a US cent per request**, because Haiku matched Sonnet on my dev set at a fraction of the cost (measured, recorded in an ADR)
 
-**Infrastructure & Tooling:** Docker · Linux · Tailscale · Git & GitHub · Nextcloud · Vaultwarden · WebDAV · Vercel
+`Node.js 24` · `Claude API (Haiku, Sonnet vision)` · `Zod` · `node:sqlite` · `32 unit tests` · `20 ADRs`
+
+### 💬 [Hermes: AI Customer-Service Chatbot](https://github.com/c-panagopoulos/hermes-ai) &nbsp;·&nbsp; [Live demo](https://hermes.cpanagopoulos.dev)
+
+A full-stack RAG chatbot built from scratch: answers are grounded in your own documents and cite their sources.
+
+- **Custom RAG pipeline:** PDF ingestion, chunking, local multilingual embeddings (`multilingual-e5-small`) in PostgreSQL + `pgvector`, so Greek and English questions find documents in either language
+- **Survived a production incident:** when a paid embedding API ran out of credits and every chat returned HTTP 500, I added a PostgreSQL full-text-search fallback first, then replaced the paid API with a local model
+- **Real-time token streaming** over Server-Sent Events, and a JWT-protected admin dashboard with live analytics
+- **Human handoff** through an n8n webhook that opens an escalation case (paused on the live demo during a server move)
+
+`React 19` · `Express` · `PostgreSQL + pgvector` · `Transformers.js` · `Groq` · `SSE` · `n8n` · `Vercel`
+
+### ⏱️ [TapStudy: NFC Study Tracker with a Local LLM](https://github.com/c-panagopoulos/tapstudy) &nbsp;·&nbsp; [Live demo](https://tapstudy.cpanagopoulos.dev)
+
+Tap an NFC tag on the desk to start or stop a study session. No app to open, no timer to remember.
+
+- **Fact-first AI insights:** a 1.5B local model (Ollama) never computes a number; every statistic is calculated in JavaScript and its output is checked against prompt injection before it reaches the page
+- **One Docker image** with React, Express, PostgreSQL and nginx, deployed as a public read-only demo behind a Cloudflare Tunnel and as a private copy on my homelab
+- **Hardened for the public internet:** per-IP rate limiting and a read-only mode enforced on the backend, not just hidden in the UI
+
+`React 19` · `Recharts` · `Express 5` · `PostgreSQL` · `Ollama` · `Docker` · `nginx` · `Cloudflare Tunnel`
+
+### More projects
+
+| Project | What it is |
+|---|---|
+| 🔎 [Ghost Data: Deletion-Audit Agent](https://github.com/c-panagopoulos/deletion-audit-agent) | My first Orchestrate (Oct 2026, top 37%): an agent that checks whether personal data is really deleted across databases, logs, PDFs and screenshots. Raised the share of 32 labelled samples reaching the correct deletion status from 75% to 96.9%. Two months later: top 13% and a bronze medal. |
+| 🌐 [Portfolio with a RAG assistant](https://github.com/c-panagopoulos/Personal-Website) | [cpanagopoulos.dev](https://cpanagopoulos.dev): the "about me" is a chat assistant that answers only from my notes, shows the sources it used, and stops the stream if its system prompt starts to leak. |
+| ⚙️ [n8n automations](https://github.com/c-panagopoulos/n8n-automations) | Two self-hosted workflows in daily use: handwritten notes become task cards through OpenAI Vision, and an AI scheduler writes my day to the calendar. |
 
 ---
 
-## Self-Hosted Homelab
+## 🧰 Tech stack
 
-My personal infrastructure for development, automation, and learning — and proof that my DevOps interest is hands-on, not theoretical:
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API" />
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+</p>
 
-- Dockerized services (Nextcloud, Vaultwarden, and more)
-- Secure remote access over Tailscale
-- Self-hosted n8n powering my automation projects
+**AI:** RAG · local embeddings · tool-using agents · output validation · prompt-injection defense · evaluation-driven development<br/>
+**Tools:** Claude Code (daily) · Git & GitHub · Postman · Cloudflare Tunnel · Tailscale · Vercel
+
+## 🖥️ Homelab
+
+A Debian server at home (Dell OptiPlex) where my services and automations run in Docker, with monitoring, Tailscale for remote access, self-hosted n8n, and a local LLM for homelab tasks. It is where I learn the operations side, and I would like to grow toward platform engineering.
+
+## 📚 Currently learning
+
+- **TypeScript**, starting with React and Express
+- **Full Stack Open** (University of Helsinki)
 
 ---
 
-## What Drives Me
-
-Technology helps me solve my own problems. When I needed structure while studying, I built automations. When I wanted more control over my tools, I built and managed my homelab. When manual work piled up, I designed workflows to remove it. That same mindset is what I bring to building software for other people.
-
----
-
-## 🌐 Connect
-
-- **Portfolio:** https://cpanagopoulos.dev
-- GitHub: **https://github.com/c-panagopoulos**  
-- LinkedIn: **https://linkedin.com/in/c-panagopoulos**  
-- Email: **contact@cpanagopoulos.dev**
-
----
-
-Thanks for stopping by. More projects are on the way.
+<p align="center"><sub>Thanks for stopping by. Open to junior developer roles: on-site or hybrid in Athens, remote, or relocation within the EU.</sub></p>
