@@ -46,7 +46,7 @@ A full-stack RAG chatbot built from scratch: answers are grounded in your own do
 - **Real-time token streaming** over Server-Sent Events, and a JWT-protected admin dashboard with live analytics
 - **Human handoff** through an n8n webhook that opens an escalation case (paused on the live demo during a server move)
 
-`React 19` · `Express` · `PostgreSQL + pgvector` · `Transformers.js` · `Groq` · `SSE` · `n8n` · `Vercel`
+`React 19` · `Express` · `PostgreSQL + pgvector` · `Transformers.js` · `Groq` · `SSE` · `n8n` · `Cloudflare Tunnel`
 
 ### ⏱️ [TapStudy: NFC Study Tracker with a Local LLM](https://github.com/c-panagopoulos/tapstudy) &nbsp;·&nbsp; [Live demo](https://tapstudy.cpanagopoulos.dev)
 
