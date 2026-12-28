@@ -16,15 +16,15 @@ I came to software from customer and technical support, where four years taught 
 
 <table>
   <tr>
-    <td align="center" width="33%">🥉<br/><b>Bronze medal</b><br/>HackerRank Orchestrate, Dec 2026<br/><sub>#534 of 4,459 · top 12%</sub></td>
-    <td align="center" width="33%">🚀<br/><b>4 live demos</b><br/>Glint · Hermes · TapStudy · Portfolio<br/><sub>all served from my own server</sub></td>
-    <td align="center" width="33%">🖥️<br/><b><a href="https://github.com/c-panagopoulos/homelab">Self-hosted homelab</a></b><br/>Debian · Docker · Incus<br/><sub>checks itself every day</sub></td>
+    <td align="center" width="33%"><b>Bronze medal</b><br/>HackerRank Orchestrate, Dec 2026<br/><sub>#534 of 4,459 · top 12%</sub></td>
+    <td align="center" width="33%"><b>4 live demos</b><br/>Glint · Hermes · TapStudy · Portfolio<br/><sub>all served from my own server</sub></td>
+    <td align="center" width="33%"><b><a href="https://github.com/c-panagopoulos/homelab">Self-hosted homelab</a></b><br/>Debian · Docker · Incus<br/><sub>checks itself every day</sub></td>
   </tr>
 </table>
 
 ---
 
-## ✨ Featured projects
+## Featured projects
 
 ### 🥉 [Campaign Budget Agent](https://github.com/c-panagopoulos/campaign-budget-agent) &nbsp;·&nbsp; [Decision records](https://github.com/c-panagopoulos/campaign-budget-agent/blob/main/docs/decisions.md)
 
@@ -37,7 +37,7 @@ I came to software from customer and technical support, where four years taught 
 
 `Node.js 24` · `Claude API (Haiku, Sonnet vision)` · `Zod` · `node:sqlite` · `32 unit tests` · `20 ADRs`
 
-### 👓 [Glint: The Emails That Matter, on Smart Glasses](https://github.com/c-panagopoulos/Glint) &nbsp;·&nbsp; [Live demo](https://glint.cpanagopoulos.dev) &nbsp;·&nbsp; [Decision records](https://github.com/c-panagopoulos/Glint/tree/main/docs/adr)
+### [Glint: The Emails That Matter, on Smart Glasses](https://github.com/c-panagopoulos/Glint) &nbsp;·&nbsp; [Live demo](https://glint.cpanagopoulos.dev) &nbsp;·&nbsp; [Decision records](https://github.com/c-panagopoulos/Glint/tree/main/docs/adr)
 
 Glint reads my Gmail, lets a language model on my own server decide which emails matter, and shows only those on my Even Realities G2 glasses, on my phone and on a web page. The demo runs in the browser with invented emails, no glasses needed.
 
@@ -47,7 +47,7 @@ Glint reads my Gmail, lets a language model on my own server decide which emails
 
 `TypeScript` · `Node.js 26` · `Express 5` · `PostgreSQL` · `React 19` · `Tailwind CSS 4` · `Zod` · `Gemma 4 on llama.cpp`
 
-### 💬 [Hermes: AI Customer-Service Chatbot](https://github.com/c-panagopoulos/hermes-ai) &nbsp;·&nbsp; [Live demo](https://hermes.cpanagopoulos.dev)
+### [Hermes: AI Customer-Service Chatbot](https://github.com/c-panagopoulos/hermes-ai) &nbsp;·&nbsp; [Live demo](https://hermes.cpanagopoulos.dev)
 
 A full-stack RAG chatbot built from scratch: answers are grounded in your own documents and cite their sources.
 
@@ -58,7 +58,7 @@ A full-stack RAG chatbot built from scratch: answers are grounded in your own do
 
 `React 19` · `Express` · `PostgreSQL + pgvector` · `Transformers.js` · `Groq` · `SSE` · `n8n` · `Cloudflare Tunnel`
 
-### ⏱️ [TapStudy: NFC Study Tracker with a Local LLM](https://github.com/c-panagopoulos/tapstudy) &nbsp;·&nbsp; [Live demo](https://tapstudy.cpanagopoulos.dev)
+### [TapStudy: NFC Study Tracker with a Local LLM](https://github.com/c-panagopoulos/tapstudy) &nbsp;·&nbsp; [Live demo](https://tapstudy.cpanagopoulos.dev)
 
 Tap an NFC tag on the desk to start or stop a study session. No app to open, no timer to remember.
 
@@ -72,13 +72,13 @@ Tap an NFC tag on the desk to start or stop a study session. No app to open, no 
 
 | Project | What it is |
 |---|---|
-| 🔎 [Ghost Data: Deletion-Audit Agent](https://github.com/c-panagopoulos/deletion-audit-agent) | My first Orchestrate (Oct 2026, 25.2/30 on the output): an agent that checks whether personal data is really deleted across databases, logs, PDFs and screenshots. Raised the share of 32 labelled samples reaching the correct deletion status from 75% to 96.9%. |
-| 🌐 [Portfolio with a RAG assistant](https://github.com/c-panagopoulos/Personal-Website) | [cpanagopoulos.dev](https://cpanagopoulos.dev): the story of how one container led me to programming, with a chat assistant that answers only from my notes and shows the passages it used. |
-| ⚙️ [n8n automations](https://github.com/c-panagopoulos/n8n-automations) | Two self-hosted workflows I built for myself: handwritten notes become task cards through OpenAI Vision, and an AI scheduler writes my day to the calendar. |
+| [Ghost Data: Deletion-Audit Agent](https://github.com/c-panagopoulos/deletion-audit-agent) | My first Orchestrate (Oct 2026, 25.2/30 on the output): an agent that checks whether personal data is really deleted across databases, logs, PDFs and screenshots. Raised the share of 32 labelled samples reaching the correct deletion status from 75% to 96.9%. |
+| [Portfolio with a RAG assistant](https://github.com/c-panagopoulos/Personal-Website) | [cpanagopoulos.dev](https://cpanagopoulos.dev): the story of how one container led me to programming, with a chat assistant that answers only from my notes and shows the passages it used. |
+| [n8n automations](https://github.com/c-panagopoulos/n8n-automations) | Two self-hosted workflows I built for myself: handwritten notes become task cards through OpenAI Vision, and an AI scheduler writes my day to the calendar. |
 
 ---
 
-## 🧰 Tech stack
+## Tech stack
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -99,7 +99,7 @@ Tap an NFC tag on the desk to start or stop a study session. No app to open, no 
 **AI:** RAG · local embeddings · tool-using agents · output validation · prompt-injection defense · evaluation-driven development<br/>
 **Tools:** Claude Code (daily) · Git & GitHub · Postman · Cloudflare Tunnel · Tailscale · Incus · nginx
 
-## 🖥️ [Homelab](https://github.com/c-panagopoulos/homelab)
+## [Homelab](https://github.com/c-panagopoulos/homelab)
 
 One small server at home (Dell OptiPlex, Debian) that hosts my public projects, my own cloud and a local language model.
 
@@ -109,7 +109,7 @@ One small server at home (Dell OptiPlex, Debian) that hosts my public projects, 
 
 It is where I learn the operations side, and I would like to grow toward platform engineering.
 
-## 📚 Currently learning
+## Currently learning
 
 - **TypeScript**, by building Glint with it
 - **Full Stack Open** (University of Helsinki)
