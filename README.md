@@ -10,7 +10,7 @@
 
 ## Hi, I'm Charalampos (Haris) 👋
 
-I'm a junior full-stack developer in Athens, Greece. I build **AI agents and full-stack apps that keep working in production**, with React, Node.js and PostgreSQL, and I run them on servers I manage myself.
+I'm a full-stack developer in Athens, Greece. I build **AI agents and full-stack apps that keep working in production**, with React, Node.js and PostgreSQL, and I run them on servers I manage myself.
 
 I came to software from customer and technical support, where four years taught me to find the real cause behind a vague problem and to follow every case until it is closed. I bring the same habit to code: **the model proposes, the code decides, and I measure before I change anything.**
 
