@@ -111,7 +111,7 @@ It is where I learn the operations side, and I would like to grow toward platfor
 
 ## Currently learning
 
-- **TypeScript**, by building Glint with it
+- **Automated testing** with Vitest, next for Glint
 - **Full Stack Open** (University of Helsinki)
 
 ---
